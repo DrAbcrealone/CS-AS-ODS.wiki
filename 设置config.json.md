@@ -2,11 +2,15 @@
 	//主要设置
     "General": {
 		//语言 zh-CN zh-HK en_US 默认zh-CN
-        "Lang": "zh-CN",
+        	"Lang": "zh-CN",
 		//启用十六位传输 目前无用
-        "Hex": false,
+        	"Hex": false,
 		//是否控制台输出IO信息（刷屏）默认true
-        "LogIO": false
+        	"LogIO": false,
+		//自动重试次数 默认为6
+		"Retry": 6,
+		//自动重试间隔 默认为1s
+		"RetryTime": 1
     },
 	//GeoIP设置
     "GeoData": {
